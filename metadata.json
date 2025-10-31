@@ -1,0 +1,5 @@
+{
+  "name": "Bookshelf Scanner",
+  "description": "An intelligent application that scans images of your bookshelf and uses the Gemini API to identify and list the titles and authors of your books.",
+  "requestFramePermissions": []
+}
